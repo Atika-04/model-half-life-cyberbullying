@@ -1,0 +1,8 @@
+pandas>=1.5
+numpy>=1.23
+scikit-learn>=1.2
+imbalanced-learn>=0.10
+gensim>=4.3
+smart_open>=6.0
+matplotlib>=3.6
+nltk>=3.8
